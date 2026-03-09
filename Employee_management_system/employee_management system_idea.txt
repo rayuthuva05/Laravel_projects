@@ -1,0 +1,13 @@
+employee_management system
+
+1. Register
+	employee id
+	Email:
+	username:
+	password:
+	
+2. Login
+	username
+	password
+
+3.

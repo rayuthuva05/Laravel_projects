@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management system</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Employee Management System</a>
+    <h4 class="navbar-brand">Username</h4>
+  </div>
+</nav>
+
+<div class="container mt-5">
+    <div class="row bg-secondary rounded mb-3">
+        <h3 style="color: aliceblue;"><i class="bi bi-clipboard-data-fill"></i> Overview</h3>
+    </div>
+    <div class="row justify-content-between mb-5">
+        <div class="col-md-3 bg-warning-subtle text-center p-4 rounded shadow">
+            <h3>Total Employees</h3>
+            <h2 class="text-center">20</h2>
+        </div>
+        <div class="col-md-3 bg-warning-subtle text-center p-4 rounded shadow">
+            <h3>Departments</h3>
+            <h2 class="text-center">3</h2>
+        </div>
+        <div class="col-md-3 bg-warning-subtle text-center p-4 rounded shadow">
+            <h3>Quick stats</h3>
+            <h2 class="text-center">Go ahead</h2>
+        </div>
+    </div>
+    <hr>
+    <div class="row mt-3 mb-5">
+        <div class="d-flex justify-content-between">
+            <h5><i class="bi bi-journal-richtext"></i>List all Employees</h5>
+            <a href="/create" class="btn btn-primary"><i class="bi bi-person-fill-add"></i></i> New Employee</a>
+        </div>
+        <div class="col-md-12 table-responsive mt-3">
+            <table class="table table-bordered rounded table-striped table-hover">
+                <thead class="table-primary">
+                    <th>NO</th>
+                    <th>EMP_ID</th>
+                    <th>Name</th>
+                    <th>Phone No</th>
+                    <th>Position</th>
+                    <th>Department</th>
+                    <th>Join Date</th>
+                    <th>Action</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1.</td>
+                        <td>J/B1/01</td>
+                        <td>R Thuvarakan</td>
+                        <td>0770854316</td>
+                        <td>Frontend developer Intern</td>
+                        <td>IT</td>
+                        <td>3.2.2026</td>
+                        <td>
+                            <a href="" class="bi bi-pencil-square btn-dark btn-sm"></a>
+                            <a href="" class="bi bi-trash btn btn-danger btn-sm"></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td>J/B1/01</td>
+                        <td>R Thuvarakan</td>
+                        <td>0770854316</td>
+                        <td>Frontend developer Intern</td>
+                        <td>IT</td>
+                        <td>3.2.2026</td>
+                        <td>
+                            <a href="" class="bi bi-pencil-square btn-dark btn-sm"></a>
+                            <a href="" class="bi bi-trash btn btn-danger btn-sm"></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td>J/B1/01</td>
+                        <td>R Thuvarakan</td>
+                        <td>0770854316</td>
+                        <td>Frontend developer Intern</td>
+                        <td>IT</td>
+                        <td>3.2.2026</td>
+                        <td>
+                            <a href="" class="bi bi-pencil-square btn-dark btn-sm"></a>
+                            <a href="" class="bi bi-trash btn btn-danger btn-sm"></a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <hr>
+    <div class="row mt-3 justify-content-between">
+        <div class="col-md-5 bg-light rounded shadow text-center p-3">
+            <h2>Assign Task</h2>
+
+            <button class="btn btn-success"><i class="bi bi-journal-plus"></i> Add</button>
+            <button class="btn btn-danger"><i class="bi bi-journal-check"></i> Check</button>
+        </div>
+        <div class="col-md-5 bg-light p-3 rounded shadow text-center">
+            <h2>Salary calculation</h2>
+
+            <button class="btn btn-success"><i class="bi bi-plus-square-fill"></i> Entroll</button>
+            <button class="btn btn-warning"><i class="bi bi-calculator-fill"></i> Calculate</button>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>

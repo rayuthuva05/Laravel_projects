@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+.card {
+    max-width: 100em;
+    flex-direction: row;
+    border: 1px solid #f9f5f5;
+    box-shadow: 0 1px 1px rgba(0 ,0 ,0,0);
+}
+
+.card img {
+    max-width: 500px;
+    margin: auto;
+    padding: 0.5em;
+    border-radius: 0.7em;
+}

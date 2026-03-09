@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management system</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Employee Management System</a>
+    <h4 class="navbar-brand">Username</h4>
+  </div>
+</nav>
+
+<div class="container mt-5">
+    <div class="row bg-secondary rounded mb-3">
+        <h3 style="color: aliceblue;"><i class="bi bi-clock-fill bi-sm"></i> Assign Task</h3>
+    </div>
+    
+    <nav class="my-3">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item active">Assign Task</li>
+        </ol>
+    </nav>
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card shadow-lg">
+                <div class="card-body">
+                    <form action="" method="post">
+                        <div class="row mb-3">
+                            <div class="col-md-12">
+                                <label for="empid" class="form-label fw-bold">EMP ID:</label>
+                                <input type="text" name="empid" id="empid" class="form-control" placeholder="Enter employee id">
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-12">
+                                <label for="task_desc" class="form-label fw-bold">Description:</label>
+                                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Assign tasks"></textarea>
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <label for="period" class="form-label fw-bold">Period:</label>
+                            <div class="col-md-5">
+                                <label for="start" class="form-label fw-bold">Start:</label>
+                                <input type="datetime-local" name="start" id="start" placeholder="Enter start time" class="form-control">
+                            </div>
+                            <div class="col-md-5">
+                                <label for="end" class="form-label fw-bold">End:</label>
+                                <input type="datetime-local" name="end" id="end" placeholder="Enter end time" class="form-control">
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-12">
+                                <label for="instruction" class="form-label fw-bold">Instruction:</label>
+                                <input class="form-control form-control" id="instruction" name="instruction" type="file">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary text-center"><i class="bi bi-plus-circle"></i> Add</button>                  
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
